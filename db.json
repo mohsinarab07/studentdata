@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Dhoni",
+      "place": "mumbai",
+      "phone": "45459898989"
+    },
+    {
+      "id": "2",
+      "name": "virat",
+      "place": "pune",
+      "phone": "8989898"
+    },
+    {
+      "id": "2",
+      "name": "Ramija",
+      "place": "Gote",
+      "phone": "8989898989"
+    }
+  ]
+}
